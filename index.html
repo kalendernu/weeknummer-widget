@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weeknummer vandaag: gratis widget voor je website</title>
+<meta name="description" content="Toon het weeknummer van vandaag op je eigen website met een klein, gratis script. Volgens ISO 8601, zoals in Nederland gebruikt.">
+<style>
+body{font:17px/1.6 Georgia,serif;max-width:680px;margin:40px auto;padding:0 20px;color:#1d1d1b}
+h1{font-size:28px;line-height:1.25}
+#weeknummer-vandaag{font:600 22px/1.3 system-ui,sans-serif;padding:16px 20px;border:2px solid #1d1d1b;display:inline-block;margin:8px 0 20px}
+pre{background:#f3f1ec;padding:14px;overflow:auto;font-size:14px}
+a{color:#0b5c8e}
+</style>
+</head>
+<body>
+<h1>Weeknummer vandaag: gratis widget</h1>
+<p>Dit kleine script laat op je eigen website zien welk weeknummer het vandaag is.</p>
+<div id="weeknummer-vandaag">Het is vandaag week ...</div>
+<h2>Zo plaats je het op je site</h2>
+<pre>&lt;div id="weeknummer-vandaag"&gt;&lt;/div&gt;
+&lt;script src="https://kalendernu.github.io/weeknummer-widget/weeknummer.js"&gt;&lt;/script&gt;</pre>
+<h2>Hoe wordt het weeknummer berekend?</h2>
+<p>Het script volgt de norm ISO 8601, die ook in Nederland gebruikt wordt. Een week begint op maandag. Week 1 is de week met de eerste donderdag van het jaar. Daardoor kunnen de eerste dagen van januari nog bij de laatste week van het vorige jaar horen: 1 tot en met 3 januari 2027 vallen bijvoorbeeld in week 53 van 2026.</p>
+<p>Alle weeknummers en feestdagen van het hele jaar staan in de <a href="https://kalendernu.nl/">kalender 2027</a> op kalendernu.nl.</p>
+<script src="weeknummer.js"></script>
+</body>
+</html>
